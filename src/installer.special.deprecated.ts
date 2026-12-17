@@ -1,4 +1,4 @@
-import { win32 } from "path";
+import path from "path";
 import {
   FileTree,
   sourcePaths,
@@ -15,8 +15,6 @@ import {
   VortexApi,
   VortexTestResult,
 } from "./vortex-wrapper";
-
-const path = win32;
 
 const CSVMERGE_UNIQUE_FILE = path.normalize(`csvmerge/CSVMerge.cmd`);
 

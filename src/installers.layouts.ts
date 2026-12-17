@@ -45,7 +45,7 @@ const MODS_EXTRA_FILETYPES_AS_STRING = MODS_EXTRA_FILETYPES_ALLOWED_IN_ANY_MOD.m
 ).join(`, `);
 
 export const MODS_EXTRA_BASEDIR = path.join(
-  `.\\${EXTENSION_NAME_INTERNAL}\\mod-extra-files\\`,
+  `./${EXTENSION_NAME_INTERNAL}/mod-extra-files/`,
 );
 
 
@@ -124,16 +124,16 @@ export const enum CoreRedscriptLayout {
 }
 
 export const REDSCRIPT_CORE_FILES = [
-  path.normalize(`engine\\config\\base\\scripts.ini`),
-  path.normalize(`engine\\tools\\scc.exe`),
-  path.normalize(`r6\\config\\cybercmd\\scc.toml`),
+  path.normalize(`engine/config/base/scripts.ini`),
+  path.normalize(`engine/tools/scc.exe`),
+  path.normalize(`r6/config/cybercmd/scc.toml`),
 ];
 export const REDSCRIPT_CORE_REQUIRED_FILES = REDSCRIPT_CORE_FILES;
 
 export const DEPRECATED_REDSCRIPT_CORE_FILES = [
-  path.normalize(`engine\\config\\base\\scripts.ini`),
-  path.normalize(`engine\\tools\\scc.exe`),
-  path.normalize(`r6\\scripts\\redscript.toml`),
+  path.normalize(`engine/config/base/scripts.ini`),
+  path.normalize(`engine/tools/scc.exe`),
+  path.normalize(`r6/scripts/redscript.toml`),
 ];
 export const DEPRECATED_REDSCRIPT_CORE_REQUIRED_FILES = DEPRECATED_REDSCRIPT_CORE_FILES;
 
@@ -167,12 +167,12 @@ export const enum CoreInputLoaderLayout {
               `,
 }
 
-export const CYBERPUNK_CACHE_PATH = path.join(`r6\\cache`);
+export const CYBERPUNK_CACHE_PATH = path.join(`r6/cache`);
 
 // Input Loader has shipped several different file sets, but every one of them
 // carries the DLL, and nothing else does.
 export const INPUT_LOADER_CORE_IDENTIFIER =
-  path.join(`red4ext\\plugins\\input_loader\\input_loader.dll`);
+  path.join(`red4ext/plugins/input_loader/input_loader.dll`);
 
 //
 // Core Mod Settings
@@ -192,7 +192,7 @@ export const enum CoreModSettingsLayout {
 // Mod Settings ships its archive, scripts and docs alongside the DLL, and the
 // set moves between releases. The DLL is the stable, unique part.
 export const MOD_SETTINGS_CORE_IDENTIFIER =
-  path.join(`red4ext\\plugins\\mod_settings\\mod_settings.dll`);
+  path.join(`red4ext/plugins/mod_settings/mod_settings.dll`);
 
 
 //
@@ -213,7 +213,7 @@ export const enum CoreTweakXLLayout {
 // As with ArchiveXL, the DLL is both unique to TweakXL and the one file every
 // release ships, so it alone identifies a core install.
 export const TWEAK_XL_CORE_IDENTIFIER =
-  path.join(`red4ext\\plugins\\TweakXL\\TweakXL.dll`);
+  path.join(`red4ext/plugins/TweakXL/TweakXL.dll`);
 
 //
 // TweakXL Mods
@@ -230,7 +230,7 @@ export const enum TweakXLLayout {
           `,
 }
 
-export const TWEAK_XL_MOD_CANONICAL_PATH_PREFIX = path.join(`r6\\tweaks\\`);
+export const TWEAK_XL_MOD_CANONICAL_PATH_PREFIX = path.join(`r6/tweaks/`);
 export const TWEAK_XL_MOD_CANONICAL_EXTENSIONS = [`.yaml`, `.yml`];
 
 
@@ -257,7 +257,7 @@ export const enum CoreAudiowareLayout {
 
 // Audioware's script set changes as the mod grows, but the DLL is constant.
 export const AUDIOWARE_CORE_IDENTIFIER =
-  path.join(`red4ext\\plugins\\audioware\\audioware.dll`);
+  path.join(`red4ext/plugins/audioware/audioware.dll`);
 
 //
 // Audioware Mods
@@ -273,7 +273,7 @@ export const enum AudiowareLayout {
           `,
 }
 
-export const AUDIOWARE_MOD_CANONICAL_PATH_PREFIX = path.join(`r6\\audioware\\`);
+export const AUDIOWARE_MOD_CANONICAL_PATH_PREFIX = path.join(`r6/audioware/`);
 export const AUDIOWARE_MOD_CANONICAL_EXTENSIONS = [`.yaml`, `.yml`, `.wav`, `.ogg`, `.mp3`, `.flac`];
 
 //
@@ -310,7 +310,7 @@ export const enum CoreArchiveXLLayout {
 // The bundled scopes, scripts and licence files vary between releases, so the
 // DLL is the only file every ArchiveXL ships, and it is unique to ArchiveXL.
 export const ARCHIVE_XL_CORE_IDENTIFIER =
-  path.join(`red4ext\\plugins\\ArchiveXL\\ArchiveXL.dll`);
+  path.join(`red4ext/plugins/ArchiveXL/ArchiveXL.dll`);
 
 //
 // Config mods of all sorts
@@ -335,16 +335,16 @@ export const enum ConfigXmlLayout {
             `,
 }
 
-export const CONFIG_XML_MOD_BASEDIR = path.join(`r6\\config\\`);
-export const CONFIG_XML_MOD_MERGEABLE_BASEDIR = path.join(`r6\\input\\`);
+export const CONFIG_XML_MOD_BASEDIR = path.join(`r6/config/`);
+export const CONFIG_XML_MOD_MERGEABLE_BASEDIR = path.join(`r6/input/`);
 
 export const CONFIG_XML_MOD_EXTENSION = `.xml`;
 
 export const CONFIG_XML_MOD_PROTECTED_FILES = [
-  path.join(`${CONFIG_XML_MOD_BASEDIR}\\inputContexts.xml`),
-  path.join(`${CONFIG_XML_MOD_BASEDIR}\\inputDeadzones.xml`),
-  path.join(`${CONFIG_XML_MOD_BASEDIR}\\inputUserMappings.xml`),
-  path.join(`${CONFIG_XML_MOD_BASEDIR}\\uiInputActions.xml`),
+  path.join(`${CONFIG_XML_MOD_BASEDIR}/inputContexts.xml`),
+  path.join(`${CONFIG_XML_MOD_BASEDIR}/inputDeadzones.xml`),
+  path.join(`${CONFIG_XML_MOD_BASEDIR}/inputUserMappings.xml`),
+  path.join(`${CONFIG_XML_MOD_BASEDIR}/uiInputActions.xml`),
 ];
 
 export const CONFIG_XML_MOD_PROTECTED_FILENAMES = CONFIG_XML_MOD_PROTECTED_FILES.map(
@@ -367,11 +367,11 @@ export const enum ConfigJsonLayout {
 
 export const CONFIG_JSON_MOD_EXTENSION = `.json`;
 
-export const CONFIG_JSON_MOD_ENGINE_BASEDIR = path.join(`engine\\config\\`);
-export const CONFIG_JSON_MOD_BASEDIR = path.join(`r6\\config\\`);
-export const CONFIG_JSON_MOD_BASEDIR_SETTINGS = path.join(`r6\\config\\settings\\`);
+export const CONFIG_JSON_MOD_ENGINE_BASEDIR = path.join(`engine/config/`);
+export const CONFIG_JSON_MOD_BASEDIR = path.join(`r6/config/`);
+export const CONFIG_JSON_MOD_BASEDIR_SETTINGS = path.join(`r6/config/settings/`);
 export const CONFIG_JSON_MOD_BASEDIR_PLATFORM = path.join(
-  `r6\\config\\settings\\platform\\pc\\`,
+  `r6/config/settings/platform/pc/`,
 );
 
 export const CONFIG_JSON_MOD_KNOWN_FILES = {
@@ -391,8 +391,8 @@ export const CONFIG_JSON_MOD_PROTECTED_DIRS = [
 
 export const CONFIG_JSON_MOD_PROTECTED_FILES = [
   ...Object.values(CONFIG_JSON_MOD_KNOWN_FILES),
-  path.join(`${CONFIG_JSON_MOD_BASEDIR_SETTINGS}\\options.json`),
-  path.join(`${CONFIG_JSON_MOD_BASEDIR_PLATFORM}\\options.json`),
+  path.join(`${CONFIG_JSON_MOD_BASEDIR_SETTINGS}/options.json`),
+  path.join(`${CONFIG_JSON_MOD_BASEDIR_PLATFORM}/options.json`),
 ];
 
 export const CONFIG_JSON_MOD_PROTECTED_FILENAMES = CONFIG_JSON_MOD_PROTECTED_FILES.map(
@@ -447,21 +447,21 @@ export const enum CoreCyberScriptLayout {
               `,
 }
 
-export const CYBERSCRIPT_CORE_BASEDIR = path.normalize(`bin\\x64\\plugins`);
+export const CYBERSCRIPT_CORE_BASEDIR = path.normalize(`bin/x64/plugins`);
 export const CYBERSCRIPT_CORE_CETBASEDIR = path.normalize(
-  `${CET_MOD_CANONICAL_PATH_PREFIX}\\quest_mod`,
+  `${CET_MOD_CANONICAL_PATH_PREFIX}/quest_mod`,
 );
 export const CYBERSCRIPT_CORE_CPSTYLING_PLUGINDIR = path.normalize(
-  `${CET_MOD_CANONICAL_PATH_PREFIX}\\CPStyling`,
+  `${CET_MOD_CANONICAL_PATH_PREFIX}/CPStyling`,
 );
 
 export const CYBERSCRIPT_CORE_ASI = path.normalize(
-  `${CYBERSCRIPT_CORE_BASEDIR}\\ImmersiveRoleplayFramework.asi`,
+  `${CYBERSCRIPT_CORE_BASEDIR}/ImmersiveRoleplayFramework.asi`,
 );
 
 export const CYBERSCRIPT_CORE_REQUIRED_FILES = [
   CYBERSCRIPT_CORE_ASI,
-  path.normalize(`${CYBERSCRIPT_CORE_CETBASEDIR}\\init.lua`),
+  path.normalize(`${CYBERSCRIPT_CORE_CETBASEDIR}/init.lua`),
 ];
 
 //
@@ -499,26 +499,26 @@ export const enum CoreRed4extLayout {
               `,
 }
 
-export const RED4EXT_CORE_BASEDIR = path.normalize(`red4ext\\`);
+export const RED4EXT_CORE_BASEDIR = path.normalize(`red4ext/`);
 
 export const RED4EXT_CORE_ONE_NINE_HOOK_DLL = path.normalize(
-  `bin\\x64\\winmm.dll`,
+  `bin/x64/winmm.dll`,
 );
 
 export const RED4EXT_CORE_ONE_SEVEN_HOOK_DLL = path.normalize(
-  `bin\\x64\\d3d11.dll`,
+  `bin/x64/d3d11.dll`,
 );
 
 export const DEPRECATED_RED4EXT_CORE_HOOK_DLL = path.normalize(
-  `bin\\x64\\powrprof.dll`,
+  `bin/x64/powrprof.dll`,
 );
 
-export const RED4EXT_PLUGIN_BASEDIR = path.normalize(`red4ext\\plugins`);
+export const RED4EXT_PLUGIN_BASEDIR = path.normalize(`red4ext/plugins`);
 export const CORE_RED4EXT_GENERATED_DIRS = [RED4EXT_PLUGIN_BASEDIR];
 const RED4EXT_BASE_FILES = [
-  path.normalize(`${RED4EXT_CORE_BASEDIR}\\LICENSE.txt`),
-  path.normalize(`${RED4EXT_CORE_BASEDIR}\\THIRD_PARTY_LICENSES.txt`),
-  path.normalize(`${RED4EXT_CORE_BASEDIR}\\RED4ext.dll`),
+  path.normalize(`${RED4EXT_CORE_BASEDIR}/LICENSE.txt`),
+  path.normalize(`${RED4EXT_CORE_BASEDIR}/THIRD_PARTY_LICENSES.txt`),
+  path.normalize(`${RED4EXT_CORE_BASEDIR}/RED4ext.dll`),
 ];
 
 export const RED4EXT_CORE_ONE_NINE_REQUIRED_FILES = [
@@ -533,8 +533,8 @@ export const RED4EXT_CORE_ONE_SEVEN_REQUIRED_FILES = [
 
 export const DEPRECATED_RED4EXT_CORE_REQUIRED_FILES = [
   DEPRECATED_RED4EXT_CORE_HOOK_DLL,
-  path.normalize(`${RED4EXT_CORE_BASEDIR}\\LICENSE.txt`),
-  path.normalize(`${RED4EXT_CORE_BASEDIR}\\RED4ext.dll`),
+  path.normalize(`${RED4EXT_CORE_BASEDIR}/LICENSE.txt`),
+  path.normalize(`${RED4EXT_CORE_BASEDIR}/RED4ext.dll`),
 ];
 
 //
@@ -636,7 +636,7 @@ export const AMM_MOD_USERMOD_CANON_DIR = path.join(
 );
 
 export const AMM_MOD_CUSTOM_APPEARANCES_CANON_DIR = path.join(
-  `${AMM_MOD_CUSTOMS_CANON_DIR}\\Custom Appearances`,
+  `${AMM_MOD_CUSTOMS_CANON_DIR}/Custom Appearances`,
 );
 
 export const AMM_MOD_APPEARANCES_REQUIRED_MATCHES = [
@@ -647,7 +647,7 @@ export const AMM_MOD_APPEARANCES_REQUIRED_MATCHES = [
 ];
 
 export const AMM_MOD_CUSTOM_ENTITIES_CANON_DIR = path.join(
-  `${AMM_MOD_CUSTOMS_CANON_DIR}\\Custom Entities`,
+  `${AMM_MOD_CUSTOMS_CANON_DIR}/Custom Entities`,
 );
 
 export const AMM_MOD_ENTITIES_REQUIRED_MATCHES = [
@@ -657,7 +657,7 @@ export const AMM_MOD_ENTITIES_REQUIRED_MATCHES = [
 ];
 
 export const AMM_MOD_CUSTOM_POSES_CANON_DIR = path.join(
-  `${AMM_MOD_CUSTOMS_CANON_DIR}\\Custom Poses`,
+  `${AMM_MOD_CUSTOMS_CANON_DIR}/Custom Poses`,
 );
 
 export const AMM_MOD_POSES_REQUIRED_MATCHES = [
@@ -668,7 +668,7 @@ export const AMM_MOD_POSES_REQUIRED_MATCHES = [
 ];
 
 export const AMM_MOD_CUSTOM_PROPS_CANON_DIR = path.join(
-  `${AMM_MOD_CUSTOMS_CANON_DIR}\\Custom Props`,
+  `${AMM_MOD_CUSTOMS_CANON_DIR}/Custom Props`,
 );
 
 export const AMM_MOD_PROPS_REQUIRED_MATCHES = [
@@ -677,23 +677,23 @@ export const AMM_MOD_PROPS_REQUIRED_MATCHES = [
   /props\s*=/,
 ];
 
-export const AMM_MOD_DECOR_CANON_DIR = path.join(`${AMM_MOD_USERMOD_CANON_DIR}\\Decor`);
+export const AMM_MOD_DECOR_CANON_DIR = path.join(`${AMM_MOD_USERMOD_CANON_DIR}/Decor`);
 
 export const AMM_MOD_DECOR_REQUIRED_KEYS = [`name`, `props`, `lights`];
 
 export const AMM_MOD_LOCATIONS_CANON_DIR = path.join(
-  `${AMM_MOD_USERMOD_CANON_DIR}\\Locations`,
+  `${AMM_MOD_USERMOD_CANON_DIR}/Locations`,
 );
 
 export const AMM_MOD_LOCATION_REQUIRED_KEYS = [`x`, `y`, `z`];
 
 export const AMM_MOD_SCRIPTS_CANON_DIR = path.join(
-  `${AMM_MOD_USERMOD_CANON_DIR}\\Scripts`,
+  `${AMM_MOD_USERMOD_CANON_DIR}/Scripts`,
 );
 
 export const AMM_MOD_SCRIPT_REQUIRED_KEYS = [`title`, `actors`];
 
-export const AMM_MOD_THEMES_CANON_DIR = path.join(`${AMM_MOD_USERMOD_CANON_DIR}\\Themes`);
+export const AMM_MOD_THEMES_CANON_DIR = path.join(`${AMM_MOD_USERMOD_CANON_DIR}/Themes`);
 
 export const AMM_MOD_THEME_REQUIRED_KEYS = [`Text`, `Border`];
 
@@ -743,7 +743,7 @@ export const enum Red4ExtLayout {
 export const RED4EXT_MOD_CANONICAL_EXTENSION = `.dll`;
 export const RED4EXT_MOD_CANONICAL_BASEDIR = path.normalize(`red4ext/plugins/`);
 
-export const RED4EXT_CORE_RED4EXT_DLL = path.join(`red4ext\\RED4ext.dll`);
+export const RED4EXT_CORE_RED4EXT_DLL = path.join(`red4ext/RED4ext.dll`);
 
 export const RED4EXT_KNOWN_NONOVERRIDABLE_DLLS = [
   path.join(`clrcompression.dll`),
@@ -757,7 +757,7 @@ export const RED4EXT_KNOWN_NONOVERRIDABLE_DLLS = [
   path.join(`wpfgfx_cor3.dll`),
 ];
 
-export const RED4EXT_KNOWN_NONOVERRIDABLE_DLL_DIRS = [path.join(`bin\\x64\\`)];
+export const RED4EXT_KNOWN_NONOVERRIDABLE_DLL_DIRS = [path.join(`bin/x64/`)];
 
 //
 // REDmod
@@ -830,7 +830,7 @@ export const REDMOD_SUBTYPE_DIRNAMES = [
   REDMOD_TWEAKS_DIRNAME,
 ];
 
-export const REDMOD_SCRIPTS_MODDED_DIR = path.join(`r6\\cache\\modded`);
+export const REDMOD_SCRIPTS_MODDED_DIR = path.join(`r6/cache/modded`);
 
 export const REDMOD_INFO_FILENAME = `info.json`;
 
@@ -886,7 +886,7 @@ const PRESET_MOD_UNLOCKER_MAGIC_HASH_FOR_BOOBIES = `14444638123505366956`;
 export const PRESET_MOD_EXTENSION = `.preset`;
 
 export const PRESET_MOD_CYBERCAT_BASEDIR = path.normalize(
-  `${EXTENSION_NAME_INTERNAL}\\presets\\cybercat\\`,
+  `${EXTENSION_NAME_INTERNAL}/presets/cybercat/`,
 );
 
 // Switch to io-ts at some point for this and AMM...
@@ -924,7 +924,7 @@ export const PRESET_MOD_CYBERCAT_REQUIRED_KEYS: (keyof PresetModCyberCatJson)[] 
 ];
 
 export const PRESET_MOD_UNLOCKER_BASEDIR = path.normalize(
-  `${CET_MOD_CANONICAL_PATH_PREFIX}\\AppearanceChangeUnlocker\\character-presets`,
+  `${CET_MOD_CANONICAL_PATH_PREFIX}/AppearanceChangeUnlocker/character-presets`,
 );
 
 export const PRESET_MOD_UNLOCKER_FEMDIR = path.join(
