@@ -52,7 +52,7 @@ const extraFilesLayout: LayoutToInstructions = (
     return NoInstructions.NoMatch;
   }
 
-  const extraFilesDirForMod = path.normalize(`.\\${MODS_EXTRA_BASEDIR}\\${modName}`);
+  const extraFilesDirForMod = path.normalize(`./${MODS_EXTRA_BASEDIR}/${modName}`);
 
   const allFromOriginalPathToOurExtraDir = allExtraFiles.map(
     moveFromTo(FILETREE_ROOT, extraFilesDirForMod),
