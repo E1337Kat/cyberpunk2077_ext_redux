@@ -1,3 +1,4 @@
+import path from "path";
 import { LoadOrder, ModList } from "../../src/load_order.types";
 import { VortexLoadOrderEntry } from "../../src/vortex-wrapper";
 
@@ -14,7 +15,7 @@ export const vortexLoadOrder: VortexLoadOrderEntry[] = [{
     redmodInfo: {
       name: `#POPPY DRESS (V2077 Autoconverted)`,
       version: `0.0.1-V2077+V2077RED`,
-      relativePath: `mods\\#POPPY DRESS (V2077 Autoconverted)`,
+      relativePath: path.join(`mods`, `#POPPY DRESS (V2077 Autoconverted)`),
       vortexModId: `#POPPY DRESS (V2077)`,
     },
   },
@@ -31,7 +32,7 @@ export const vortexLoadOrder: VortexLoadOrderEntry[] = [{
     redmodInfo: {
       name: `AuskaWorks - Guinevere's Always-On Chrome`,
       version: `1.0`,
-      relativePath: `mods\\AuskaWorks - Guinevere's Always-On Chrome`,
+      relativePath: path.join(`mods`, `AuskaWorks - Guinevere's Always-On Chrome`),
       vortexModId: `Guinevere's Always-On Chrome v1.0.0 (V2077)`,
     },
   },
@@ -50,7 +51,7 @@ export const vortexLoadOrder: VortexLoadOrderEntry[] = [{
     redmodInfo: {
       name: `Better_Apartment_Views`,
       version: `1.e3`,
-      relativePath: `mods\\Better_Apartment_Views`,
+      relativePath: path.join(`mods`, `Better_Apartment_Views`),
       vortexModId: `5401`,
     },
   },
@@ -69,7 +70,7 @@ export const vortexLoadOrder: VortexLoadOrderEntry[] = [{
     redmodInfo: {
       name: `PanamRomancedEnhanced`,
       version: `1.4`,
-      relativePath: `mods\\PanamRomancedEnhanced`,
+      relativePath: path.join(`mods`, `PanamRomancedEnhanced`),
       vortexModId: `4626`,
     },
   },
@@ -88,7 +89,7 @@ export const vortexLoadOrder: VortexLoadOrderEntry[] = [{
     redmodInfo: {
       name: `PanamRomancedEnhancedPrivacy`,
       version: `1.4`,
-      relativePath: `mods\\PanamRomancedEnhancedPrivacy`,
+      relativePath: path.join(`mods`, `PanamRomancedEnhancedPrivacy`),
       vortexModId: `4626`,
     },
   },
@@ -105,7 +106,7 @@ export const v2077LoadOrder: LoadOrder = {
       vortexModVersion: ``,
       redmodName: `#POPPY DRESS (V2077 Autoconverted)`,
       redmodVersion: `0.0.1-V2077+V2077RED`,
-      redmodPath: `mods\\#POPPY DRESS (V2077 Autoconverted)`,
+      redmodPath: path.join(`mods`, `#POPPY DRESS (V2077 Autoconverted)`),
       enabled: true,
     },
     {
@@ -113,7 +114,7 @@ export const v2077LoadOrder: LoadOrder = {
       vortexModVersion: ``,
       redmodName: `AuskaWorks - Guinevere's Always-On Chrome`,
       redmodVersion: `1.0`,
-      redmodPath: `mods\\AuskaWorks - Guinevere's Always-On Chrome`,
+      redmodPath: path.join(`mods`, `AuskaWorks - Guinevere's Always-On Chrome`),
       enabled: true,
     },
     {
@@ -122,7 +123,7 @@ export const v2077LoadOrder: LoadOrder = {
       vortexModVersion: `1.e3`,
       redmodName: `Better_Apartment_Views`,
       redmodVersion: `1.e3`,
-      redmodPath: `mods\\Better_Apartment_Views`,
+      redmodPath: path.join(`mods`, `Better_Apartment_Views`),
       enabled: true,
     },
     {
@@ -131,7 +132,7 @@ export const v2077LoadOrder: LoadOrder = {
       vortexModVersion: `1.4`,
       redmodName: `PanamRomancedEnhanced`,
       redmodVersion: `1.4`,
-      redmodPath: `mods\\PanamRomancedEnhanced`,
+      redmodPath: path.join(`mods`, `PanamRomancedEnhanced`),
       enabled: true,
     },
     {
@@ -140,7 +141,7 @@ export const v2077LoadOrder: LoadOrder = {
       vortexModVersion: `1.4`,
       redmodName: `PanamRomancedEnhancedPrivacy`,
       redmodVersion: `1.4`,
-      redmodPath: `mods\\PanamRomancedEnhancedPrivacy`,
+      redmodPath: path.join(`mods`, `PanamRomancedEnhancedPrivacy`),
       enabled: true,
     },
   ],

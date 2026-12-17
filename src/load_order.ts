@@ -1,6 +1,4 @@
-import {
-  win32,
-} from "path";
+import path from "path";
 // eslint-disable-next-line import/no-extraneous-dependencies
 import {
   Promise,
@@ -128,9 +126,6 @@ import {
 import {
   showInvalidLoadOrderFileErrorDialog,
 } from "./ui.dialogs";
-
-// Ensure we're using win32 conventions
-const path = win32;
 
 
 // Defs
