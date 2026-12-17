@@ -5,9 +5,7 @@ import {
   rm,
   writeFile,
 } from "node:fs/promises";
-import {
-  win32,
-} from "path";
+import path from "path";
 import {
   actions,
   selectors,
@@ -48,9 +46,6 @@ import {
   VortexLoadOrderGameInfo,
   vortexUtil,
 } from "./vortex-wrapper";
-
-// Ensure we're using win32 conventions
-const path = win32;
 
 // The game reads this from archive\pc\mod: listed archives load first, in order, then the rest.
 const ARCHIVE_MODLIST_FILENAME = `modlist.txt`;
